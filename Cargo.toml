@@ -1,0 +1,12 @@
+[package]
+name = "russh-kex-guess-repro"
+version = "0.1.0"
+edition = "2021"
+
+# Standalone so it doesn't get pulled into a parent workspace.
+[workspace]
+
+[dependencies]
+russh = "0.62.1"
+tokio = { version = "1", features = ["full"] }
+rand = "0.10"
